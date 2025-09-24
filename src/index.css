@@ -1,0 +1,17 @@
+:root {
+  --color-main: rgba(0, 121, 201, 0.8);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-main);
+  display: flex;
+  justify-content: center;
+  padding-top: 32px;
+}

@@ -7,7 +7,7 @@ import { getSubheading } from "./utils/getSubheading";
 function App() {
   const [isFormShown, setIsFormShown] = useState(false);
   const [todos, setTodos] = useState([
-    { name: "zadanie pierwsze", done: false, id: 1 },
+    { name: "nowe zadanie", done: false, id: 1 },
     { name: "zadanie drugie", done: true, id: 2 },
   ]);
 
